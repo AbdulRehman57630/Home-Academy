@@ -8,16 +8,18 @@ import VideoGrid from '../components/Video'
 import InfiniteMarquee from '../components/Index'
 import SkillAssessment from '../components/SkillAssessment'
 import GrammarVisualizer from '../components/GrammarVisualizer'
-import PronunciationTrainer from '../components/PronunciationTrainer'
+import Teacher from './Teacher'
+import Student from './Student'
 const Home = () => {
     return (
         <div>
             <Banner/>
             <InfiniteMarquee />
             <LevelCards />
+            <Teacher/>
+            <Student />
             <SkillAssessment />
             <GrammarVisualizer />
-            <PronunciationTrainer />
              <Cardsinfor /> 
             <Testimonials />
             <VideoGrid />

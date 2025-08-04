@@ -90,7 +90,7 @@ const Banner = () => {
             {/* Stats */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
               {[
-                { label: "Students Trained", value: 1200, suffix: "+" },
+                { label: "Students Trained", value: 2000, suffix: "+" },
                 { label: "Success Rate", value: 97, suffix: "%" },
                 { label: "Expert Teachers", value: 15, suffix: "+" },
                 { label: "Average Rating", value: 4.9, suffix: "/5", decimals: 1 }

@@ -6,7 +6,6 @@ const Register = () => {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    password: '',
     age: '',
     gender: '',
     country: '',
@@ -49,7 +48,6 @@ const Register = () => {
           {[
             { name: 'name', type: 'text', label: 'Full Name' },
             { name: 'email', type: 'email', label: 'Email Address' },
-            { name: 'password', type: 'password', label: 'Password' },
             { name: 'age', type: 'number', label: 'Age' },
             { name: 'phone', type: 'text', label: 'Phone Number' },
             { name: 'education', type: 'text', label: 'Education' },

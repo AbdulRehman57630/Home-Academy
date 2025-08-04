@@ -7,7 +7,6 @@ export const signup = async (req, res) => {
     const {
       name,
       email,
-      password,
       level,
       age,
       gender,
@@ -18,11 +17,7 @@ export const signup = async (req, res) => {
     } = req.body;
 
     //  Basic check: Password should be at least 8 characters
-    if (password.length < 8) {
-      return res.status(400).json({
-        message: 'Password should be at least 8 characters long',
-      });
-    }
+  
 
     //  Check if email already exists
     const existingStudent = await Student.findOne({ email });
@@ -30,14 +25,10 @@ export const signup = async (req, res) => {
       return res.status(400).json({ message: 'Email already registered' });
     }
 
-    //  Hash the password
-    const hashedPassword = await bcrypt.hash(password, 10);
-
     //  Create new student
     const newStudent = new Student({
       name,
       email,
-      password: hashedPassword,
       level,
       age,
       gender,

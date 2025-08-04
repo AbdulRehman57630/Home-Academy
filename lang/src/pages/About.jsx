@@ -188,7 +188,7 @@ const About = () => {
               viewport={{ once: true }}
             >
               <img
-                src="/principle.jpg"
+                src="/principel.jpg"
                 alt="Principal"
                 className="w-64 h-64 object-cover rounded-full shadow-lg border-4 border-indigo-300"
               />

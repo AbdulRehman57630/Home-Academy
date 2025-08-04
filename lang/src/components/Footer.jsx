@@ -14,7 +14,7 @@ const Footer = () => {
               Home Academy
             </h3>
             <p className="text-gray-400 mb-4">
-              Premier English language center providing quality education since 2010. 
+              Premier English language center providing quality education since 1999. 
               We help students achieve fluency and confidence in English communication.
             </p>
             <div className="flex space-x-4">
@@ -33,18 +33,7 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Quick Links */}
-          <div>
-            <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
-            <ul className="space-y-2">
-              <li><a href="#" className="text-gray-400 hover:text-white transition">Home</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition">Courses</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition">Levels</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition">Instructors</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition">Testimonials</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition">Contact</a></li>
-            </ul>
-          </div>
+         
 
           {/* Contact Info */}
           <div>
@@ -52,15 +41,16 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start">
                 <FaMapMarkerAlt className="text-gray-400 mt-1 mr-3 flex-shrink-0" />
-                <span className="text-gray-400">123 Education Street, Learning City, LC 12345</span>
+                <span className="text-gray-400">Abdullah Apartment, New Kumharwara, Near Spicy Corner, Lyari, Karachi</span>
               </li>
               <li className="flex items-center">
                 <FaPhone className="text-gray-400 mr-3" />
-                <a href="tel:+1234567890" className="text-gray-400 hover:text-white transition">+1 (234) 567-890</a>
+                <a href="tel:+1234567890" className="text-gray-400 hover:text-white transition">
+0332-3769179 / 0332-2449008</a>
               </li>
               <li className="flex items-center">
                 <FaEnvelope className="text-gray-400 mr-3" />
-                <a href="mailto:info@homeacademy.com" className="text-gray-400 hover:text-white transition">info@homeacademy.com</a>
+                <a href="mailto:info@homeacademy.com" className="text-gray-400 hover:text-white transition">homeacademy.lyari@gmail.com</a>
               </li>
             </ul>
           </div>
@@ -69,20 +59,7 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4">Newsletter</h4>
             <p className="text-gray-400 mb-4">Subscribe to get updates on new courses and offers</p>
-            <form className="flex">
-              <input 
-                type="email" 
-                placeholder="Your email" 
-                className="px-4 py-2 rounded-l-lg text-gray-900 w-full focus:outline-none"
-                required
-              />
-              <button 
-                type="submit" 
-                className="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r-lg transition"
-              >
-                Subscribe
-              </button>
-            </form>
+         
           </div>
         </div>
 
